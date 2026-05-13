@@ -2,7 +2,7 @@
 #include <cstring>
 #include <cstdlib>
 
-// --- Selection Sort ---
+//сортировка выбором
 void selectionSort(Product** arr, int n, CompareFunc cmp) {
     for (int i = 0; i < n - 1; i++) {
         int minIdx = i;
@@ -18,7 +18,7 @@ void selectionSort(Product** arr, int n, CompareFunc cmp) {
     }
 }
 
-// --- Merge Sort ---
+//сортировка сли€нием
 static void merge(Product** arr, int l, int m, int r, CompareFunc cmp) {
     int n1 = m - l + 1, n2 = r - m;
     Product** L = new Product * [n1];
@@ -49,7 +49,6 @@ void mergeSort(Product** arr, int n, CompareFunc cmp) {
     if (n > 1) mergeSortHelper(arr, 0, n - 1, cmp);
 }
 
-// ---  ритерии сравнени€ ---
 
 // ѕо убыванию количества
 int compareByQuantityDesc(const Product* a, const Product* b) {

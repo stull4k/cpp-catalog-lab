@@ -1,10 +1,10 @@
-49.90 5 Household Goods Laundry Soap
-120.00 10 Groceries UHT Milk
-350.50 2 Electronics Wireless Headphones
-85.00 20 Household Goods Laundry Detergent
-200.00 8 Electronics Mechanical Keyboard
-60.00 15 Groceries Rye Bread
-99.99 0 Household Goods Air Freshener
-450.00 3 Electronics Gaming Mouse
-30.00 50 Stationery 48-Sheet Notebook
-150.00 7 Household Goods Self-Wringing Mop
+49.90 5 Промтовары Мыло хозяйственное
+120.00 10 Продукты Молоко ультрапастеризованное
+350.50 2 Электроника Наушники беспроводные
+85.00 20 Промтовары Стиральный порошок
+200.00 8 Электроника Клавиатура механическая
+60.00 15 Продукты Хлеб ржаной
+99.99 0 Промтовары Освежитель воздуха
+450.00 3 Электроника Мышь игровая
+30.00 50 Канцтовары Тетрадь 48 листов
+150.00 7 Промтовары Швабра с отжимом

@@ -1,3 +1,4 @@
+#define _CRT_SECURE_NO_WARNINGS
 #include "file_reader.h"
 #include <cstdio>
 #include <cstring>
