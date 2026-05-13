@@ -27,6 +27,12 @@
     <ClCompile Include="sort.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
+<<<<<<< HEAD
+=======
+    <ClCompile Include="process.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+>>>>>>> unit-test
   </ItemGroup>
   <ItemGroup>
     <Text Include="data.txt">
@@ -49,5 +55,11 @@
     <ClInclude Include="sort.h">
       <Filter>Файлы заголовков</Filter>
     </ClInclude>
+<<<<<<< HEAD
+=======
+    <ClInclude Include="processing.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+>>>>>>> unit-test
   </ItemGroup>
 </Project>
