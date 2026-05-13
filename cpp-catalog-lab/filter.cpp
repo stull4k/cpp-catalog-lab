@@ -13,7 +13,7 @@ int filterProducts(Product* source, int sourceCount,
 }
 
 bool isByCategory(const Product* p) {
-    return strcmp(p->category, "Household") == 0;
+    return strcmp(p->category, "Промтовары") == 0;
 }
 
 bool isByPrice(const Product* p) {
